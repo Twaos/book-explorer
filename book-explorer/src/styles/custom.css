@@ -1,0 +1,50 @@
+/* Responsiivne disain */
+body {
+  background-color: #f8f9fa;
+}
+
+.card {
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 1.8rem;
+  }
+  
+  .card-title {
+    font-size: 1rem;
+  }
+}
+
+/* Laadimisolek */
+.spinner-border {
+  width: 3rem;
+  height: 3rem;
+}
+
+/* Raamatukaartide ühtlane kõrgus */
+.card-img-top {
+  background-color: #f0f0f0;
+}
+
+/* Piltide sujuv laadimine */
+.card-img-top {
+  transition: opacity 0.3s ease;
+}
+
+/* Placeholder piltide stiil */
+.card-img-top[src*="placeholder"] {
+  object-fit: cover;
+  opacity: 0.7;
+}
+/* Placeholder SVG pildi stiil */
+.card-img-top svg {
+  width: auto;
+  max-height: 180px;
+  margin: 0 auto;
+}
